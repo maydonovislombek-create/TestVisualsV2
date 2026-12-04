@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "testvisuals",
+  "version": "${version}",
+  "name": "TestVisuals",
+  "description": "Sleek dark-glassmorphism visual mod for Minecraft 1.21.4 inspired by PulseVisuals.",
+  "authors": [
+    "TestVisuals"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.testvisuals.TestVisualsClient"
+    ]
+  },
+  "mixins": [
+    "testvisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
